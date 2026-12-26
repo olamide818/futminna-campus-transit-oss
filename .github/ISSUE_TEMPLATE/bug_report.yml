@@ -1,0 +1,42 @@
+name: Bug report
+description: Something is broken or shows wrong transit information
+title: "fix: "
+labels: ["bug"]
+body:
+  - type: input
+    id: location
+    attributes:
+      label: Route or stop affected
+      placeholder: Name the route or stop, or write "not specific"
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open ...
+        2. Select ...
+        3. See ...
+    validations:
+      required: true
+  - type: dropdown
+    id: device
+    attributes:
+      label: Device
+      options:
+        - Android phone
+        - iPhone
+        - Laptop or desktop
+    validations:
+      required: true
